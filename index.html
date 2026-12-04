@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A10 - Cookies</title>
+</head>
+<body>
+    <h1>JavaScript Cookies</h1>
+    <p id="message"></p>
+
+    <script>
+        if (document.cookie.indexOf("A10=Hello") == -1) {
+            document.cookie = "A10=Hello; max-age=86400";
+            document.getElementById("message").textContent = "Cookie created. Reload the page.";
+        } else {
+            document.getElementById("message").textContent = "Cookie: " + document.cookie;
+        }
+    </script>
+
+    <footer>
+        <p>&copy; Arman Satani - November 17th</p>
+    </footer>
+</body>
+</html>
